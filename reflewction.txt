@@ -1,0 +1,5 @@
+How does file-based routing simplify navigation?
+File-based routing in Next.js simplifies navigation because routes are automatically created based on the file structure inside the pages directory. This means developers do not need to manually configure routes like in traditional React applications. By simply creating a new file, a new route is generated. This makes the project easier to organize, reduces errors, and helps developers understand the structure of the application quickly.
+
+When would SSR be beneficial in a project?
+Server-side rendering (SSR) is beneficial when a page needs to display up-to-date information every time it is requested. This is useful for dashboards, user-specific content, or data that changes frequently. SSR also improves search engine optimization (SEO) because the page content is fully rendered on the server before being sent to the browser. This makes SSR ideal for projects where performance, fresh data, and visibility on search engines are important.
